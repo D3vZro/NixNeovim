@@ -19,6 +19,10 @@
     vimtex = {
       enable = true;
       texlivePackage = null;
+
+      settings = {
+        compiler_method = "tectonic";
+      };
     };
   };
 }
